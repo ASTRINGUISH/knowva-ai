@@ -1,0 +1,17 @@
+Region,Quarter,Product,Revenue_INR_Lakh,Units_Sold,Target_Achievement_pct
+North,Q1 2025,Nimbus Analytics,118,354,90.8
+North,Q2 2025,Nimbus Analytics,124,372,95.4
+North,Q3 2025,Nimbus Analytics,131,393,100.8
+North,Q4 2025,Nimbus Analytics,142,426,109.2
+South,Q1 2025,Nimbus Analytics,135,405,103.8
+South,Q2 2025,Nimbus Analytics,141,423,108.5
+South,Q3 2025,Nimbus Analytics,150,450,115.4
+South,Q4 2025,Nimbus Analytics,163,489,125.4
+East,Q1 2025,Nimbus Analytics,92,276,70.8
+East,Q2 2025,Nimbus Analytics,97,291,74.6
+East,Q3 2025,Nimbus Analytics,101,303,77.7
+East,Q4 2025,Nimbus Analytics,110,330,84.6
+West,Q1 2025,Nimbus Analytics,126,378,96.9
+West,Q2 2025,Nimbus Analytics,133,399,102.3
+West,Q3 2025,Nimbus Analytics,129,387,99.2
+West,Q4 2025,Nimbus Analytics,148,444,113.8

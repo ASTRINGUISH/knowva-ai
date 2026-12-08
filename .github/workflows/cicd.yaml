@@ -1,0 +1,21 @@
+# KNOWVA AI CI — local-only checks, no cloud deployment, no secrets.
+name: KNOWVA AI CI
+on:
+  push:
+    branches: [main, knowva-development]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      KNOWVA_LLM_PROVIDER: mock
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt
+      - run: python scripts/generate_sample_data.py
+      - run: pytest -m "not live" -q

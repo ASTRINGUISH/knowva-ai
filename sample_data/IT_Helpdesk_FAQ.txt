@@ -1,0 +1,12 @@
+Orbitra IT Helpdesk — Frequently Asked Questions
+FICTIONAL SAMPLE DATA for the KNOWVA AI demo. Orbitra Technologies is an invented company.
+
+How do I contact the IT helpdesk?
+Call internal extension 4357 (HELP) or raise a ticket in the ServiceDesk portal. The helpdesk is staffed from
+8:00 AM to 8:00 PM IST, Monday to Saturday.
+
+How do I connect to the company network from home?
+Use the OrbitConnect VPN client. OrbitConnect requires multi-factor authentication every 12 hours.
+
+How long does it take to get a replacement laptop?
+Standard laptop replacements are delivered within 3 working days of approval.

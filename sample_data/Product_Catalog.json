@@ -1,0 +1,28 @@
+{
+  "notice": "FICTIONAL SAMPLE DATA for the KNOWVA AI demo. Orbitra Technologies is an invented company.",
+  "catalog_version": "2025.2",
+  "currency": "USD",
+  "products": [
+    {
+      "sku": "NIM-STD",
+      "name": "Nimbus Standard",
+      "monthly_price_usd": 99,
+      "max_users": 10,
+      "support": "Email, next business day"
+    },
+    {
+      "sku": "NIM-PRO",
+      "name": "Nimbus Professional",
+      "monthly_price_usd": 249,
+      "max_users": 50,
+      "support": "Email and chat, 8 hours"
+    },
+    {
+      "sku": "NIM-ENT",
+      "name": "Nimbus Enterprise",
+      "monthly_price_usd": 499,
+      "max_users": 500,
+      "support": "24x7 phone, 1 hour"
+    }
+  ]
+}
