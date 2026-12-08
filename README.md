@@ -509,7 +509,7 @@ Live tests are skipped automatically if Ollama is not running.
 | Where | What runs | LLM | Status |
 | --- | --- | --- | --- |
 | Local (Windows 11, CPU) | Full suite: `pytest` | Mock for unit and integration tests; **real `qwen2.5:3b`** for the 11 live tests | Ran for this release from a clean copy of this repository: **150 passed, 0 failed, 0 skipped** |
-| GitHub Actions CI ([cicd.yaml](.github/workflows/cicd.yaml)) | `pytest -m "not live"` on Ubuntu, Python 3.12 | **Mock only.** CI has no Ollama, so it does not test real model answers. | Configured to run on every push to `main`; it has not run yet, because the repository is not published |
+| GitHub Actions CI ([cicd.yaml](.github/workflows/cicd.yaml)) | `pytest -m "not live"` on Ubuntu, Python 3.12 | **Mock only.** CI has no Ollama, so it does not test real model answers. | Runs on every push to `main` ([Actions](https://github.com/ASTRINGUISH/knowva-ai/actions)); the first run passed: 139 passed, 11 live tests deselected |
 
 Details are in [docs/TESTING.md](docs/TESTING.md).
 
